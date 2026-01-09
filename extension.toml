@@ -1,0 +1,10 @@
+id = "immigrant"
+name = "Immigrant"
+version = "0.1.0"
+schema_version = 1
+authors = ["Yaroslav Bolyukin <iam@lach.pw>"]
+description = "Immigrant schema definition language support"
+
+[grammars.immigrant]
+repository = "https://github.com/deltarocks/tree-sitter-immigrant.git"
+rev = "81eb0a5accacfdf5846080cac59f56ee5ec41cdf"
