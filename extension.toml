@@ -1,9 +1,10 @@
 id = "immigrant"
 name = "Immigrant"
-version = "0.1.0"
+version = "0.1.1"
 schema_version = 1
 authors = ["Yaroslav Bolyukin <iam@lach.pw>"]
 description = "Immigrant schema definition language support"
+repository = "https://github.com/deltarocks/tree-sitter-immigrant"
 
 [grammars.immigrant]
 repository = "https://github.com/deltarocks/tree-sitter-immigrant.git"
